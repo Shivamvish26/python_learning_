@@ -1,0 +1,28 @@
+Git steps for hello-app
+
+On your laptop
+  git init -b main
+  git status
+  git add .
+  git commit -m "First version"
+  git log --oneline
+
+Try it on a branch
+  git switch -c greeting
+  (edit greeting.py)
+  git diff
+  git add greeting.py
+  git commit -m "Make the greeting friendlier"
+  git switch main
+  git merge greeting
+
+Keep files out of Git
+  Put these lines in a file named .gitignore
+  .venv/
+  __pycache__/
+
+With GitHub (use your own repository address)
+  git remote add origin <address>
+  git push -u origin main
+  git clone <address>
+  git pull

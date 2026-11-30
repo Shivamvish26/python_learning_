@@ -1,0 +1,6 @@
+print("Tea", "and", "toast")
+print("10", "30", sep=":")
+print("Loading", end="...")
+print("done")
+print(2 + 3)
+print("2 + 3")

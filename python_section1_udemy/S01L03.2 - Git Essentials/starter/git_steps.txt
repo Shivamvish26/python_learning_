@@ -1,0 +1,28 @@
+Git steps for hello-app
+
+On your laptop
+  git ____ -b main
+  git ____
+  git ____ .
+  git ____ -m "First version"
+  git ____ --oneline
+
+Try it on a branch
+  git ____ -c greeting
+  (edit greeting.py)
+  git ____
+  git ____ greeting.py
+  git ____ -m "Make the greeting friendlier"
+  git ____ main
+  git ____ greeting
+
+Keep files out of Git
+  Put two lines in a file named .gitignore
+  ______
+  ______
+
+With GitHub (use your own repository address)
+  git ______ add origin <address>
+  git ____ -u origin main
+  git ____ <address>
+  git ____
