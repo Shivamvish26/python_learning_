@@ -21,3 +21,9 @@ print(numbers)
 
 numbers.reverse()
 print(numbers)
+
+
+# allows the duplicate values
+list = ['apple', 'banana', 'cherry', 'apple']
+print(list)
+
